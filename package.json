@@ -1,0 +1,28 @@
+{
+  "name": "preset-det-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "室内智能巡视（预置位检测）Vue2 本地可运行 demo，包含 mock 接口与页面交互",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "axios-mock-adapter": "^1.22.0",
+    "core-js": "^3.37.1",
+    "element-ui": "^2.15.14",
+    "vue": "^2.7.16",
+    "vue-router": "^3.6.5"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^8.7.1",
+    "vue-template-compiler": "^2.7.16"
+  }
+}
